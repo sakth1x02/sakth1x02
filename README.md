@@ -1,118 +1,102 @@
-<h1 align="center">Sakthibalan M</h1>
+<div align="center">
 
-<p align="center">
-AWS Certified Cloud Engineer • DevOps & Automation Enthusiast
-</p>
+Sakthibalan M
 
-<p align="center">
-Chennai, India |
-<a href="mailto:sakthisumathi2002@gmail.com">sakthisumathi2002@gmail.com</a> |
-+91-8610336819
-</p>
+Cloud Engineer | AWS | Terraform | Ansible | Linux
 
-<p align="center">
-<a href="https://www.linkedin.com/in/sakthibalan-devops">LinkedIn</a> •
-<a href="https://github.com/sakth1x02">GitHub</a>
-</p>
+<p> <a href="https://www.linkedin.com/in/sakthibalan-devops"> <img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin" /> </a> <a href="https://github.com/sakth1x02"> <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github" /> </a> <a href="mailto:sakthisumathi2002@gmail.com"> <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" /> </a> </p>
 
----
+Chennai, India
 
-## About Me
+</div>
 
-AWS Certified Cloud Engineer with hands-on experience in building scalable cloud infrastructure, CI/CD pipelines, and automation workflows using **AWS, Terraform, Docker, Jenkins, and Ansible**.
+About Me
 
-Experienced in application deployments, infrastructure cost optimization, and designing reliable cloud architectures. Interested in DevOps practices, infrastructure automation, and cloud-native technologies.
+Cloud Engineer with 2+ years of experience in AWS cloud infrastructure, server migration, database migration, and client support.
 
----
+Experienced in gathering client requirements, preparing AWS architecture diagrams, managing client AWS accounts, and supporting cloud infrastructure operations.
 
-## Technical Skills
+Interested in cloud infrastructure management, automation, and improving system reliability.
 
-| Category | Tools & Technologies |
-|--------|----------------------|
-| **Cloud Platforms** | AWS (EC2, S3, RDS, ECS, Fargate, IAM, VPC, Route53, CloudFront, SNS, SSM) |
-| **DevOps & CI/CD** | Jenkins, GitLab CI, GitHub Actions |
-| **Infrastructure as Code** | Terraform, Ansible |
-| **Containers** | Docker |
-| **Operating Systems** | Linux (Ubuntu, Amazon Linux) |
-| **Web Servers** | NGINX |
-| **Version Control** | Git, GitHub |
-| **Databases** | MySQL, PostgreSQL |
-| **SEO & Marketing Tools** | SEMrush, Google Analytics, Google Search Console, WordPress, GravityWrite, Canva |
+Technical Skills
 
----
+Cloud Platform
 
-## Professional Experience
+<p> <img src="https://img.shields.io/badge/Amazon_AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" /> </p>
 
-### Cloud Support Engineer
-**Hadstechnovations**
-**Aug 2024 – Present**
+Infrastructure as Code
 
-- Administered Linux-based servers by deploying applications, configuring NGINX, and performing routine system maintenance.
-- Designed and maintained CI/CD pipelines using **Jenkins, Ansible, and GitLab CI** to support automated application deployments.
-- Automated operational and administrative tasks using **Bash scripting**, improving deployment efficiency and reducing manual effort.
-- Monitored system health, analyzed application and server logs, and assisted in troubleshooting production issues.
-- Performed AWS infrastructure cost optimization by reviewing resource utilization and identifying optimization opportunities.
-- Assisted in **two large-scale infrastructure migrations** and independently completed **three server migration projects** with minimal downtime.
-- Collaborated with cross-functional teams during production deployments, incident resolution, and root cause analysis.
-- Documented deployment procedures, troubleshooting steps, and operational runbooks to improve knowledge sharing and support efficiency.
----
+<p> <img src="https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white" /> <img src="https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white" /> </p>
 
-## Projects
+Operating Systems & Scripting
 
-### AWS 3-Tier Architecture Deployment
+<p> <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" /> <img src="https://img.shields.io/badge/Windows_Server-0078D6?style=flat-square&logo=windows&logoColor=white" /> <img src="https://img.shields.io/badge/Bash-121011?style=flat-square&logo=gnubash&logoColor=white" /> </p>
 
-- Designed and implemented a scalable **3-tier architecture on AWS**.
-- Configured **NGINX web servers** on EC2 instances.
-- Implemented **load balancing and secure networking using VPC**.
-- Automated infrastructure provisioning using **Terraform**.
+Version Control
 
----
+<p> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" /> <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" /> </p>
 
-### CI/CD Pipeline Automation
+Monitoring & Networking
 
-- Designed automated **CI/CD pipelines using GitHub Actions and Jenkins**.
-- Implemented automated **application deployment workflows**.
-- Integrated **containerized deployments using Docker**.
+<p> <img src="https://img.shields.io/badge/Amazon_CloudWatch-FF9900?style=flat-square&logo=amazonaws&logoColor=white" /> </p>
 
----
+Professional Experience
+Cloud Engineer | Hadstechnovations
 
-## Education
+August 2024 – Present
 
-| Degree | Institution | Year | Result |
-|------|-------------|------|--------|
-| B.E Mechanical Engineering | Karpagam Institute of Technology, Coimbatore | 2020 – 2024 | 7.64 CGPA |
+Worked on migrating on-premises data servers to AWS cloud infrastructure.
+Gathered client requirements and prepared AWS architecture diagrams based on business and technical needs.
+Designed cloud infrastructure solutions based on client requirements.
+Participated in database migration activities and supported data migration to AWS.
+Managed multiple client AWS accounts and handled cloud infrastructure requirements.
+Monitored cloud resources and performed regular infrastructure checks.
+Managed client support tickets and followed up on technical issues until resolution.
+Assisted in server troubleshooting, monitoring, and resolving cloud-related issues.
+Worked with Terraform and Ansible for infrastructure management and automation.
+Coordinated with clients and internal teams to ensure smooth cloud operations.
+Areas of Experience
+Area	Experience
+Cloud Migration	On-Premises to AWS Migration, Database Migration
+Cloud Architecture	Client Requirement Gathering, AWS Architecture Diagrams
+Infrastructure Management	AWS Account Management, Resource Monitoring
+Automation	Terraform, Ansible
+Cloud Support	Ticket Management, Troubleshooting, Technical Support
+GitHub Statistics
 
----
+<div align="center">
 
-## Certifications
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=sakth1x02&show_icons=true&theme=tokyonight&hide_border=true" />
 
-- AWS Certified Solutions Architect – Associate  
-  https://www.credly.com/badges/3ca21e80-3d69-47ad-b855-d292a680c88d/public_url
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sakth1x02&layout=compact&theme=tokyonight&hide_border=true" />
 
-- DevOps Certification – QTree Technologies (2024)
+<br/><br/>
 
-- NPTEL – Design Practice (2023)
+<img src="https://streak-stats.demolab.com?user=sakth1x02&theme=tokyonight&hide_border=true" />
 
----
+</div>
 
-## Languages
+Education
 
-- English – Professional  
-- Tamil – Native
+B.E Mechanical Engineering
 
----
+Karpagam Institute of Technology, Coimbatore
 
-## Interests
+2020 – 2024 | CGPA: 7.64
 
-- DevOps Engineering  
-- Cloud Infrastructure  
-- Automation and CI/CD  
-- Infrastructure as Code  
+Certifications
+AWS Certified Solutions Architect – Associate
+View Certificate
+DevOps Certification – QTree Technologies (2024)
+NPTEL – Design Practice (2023)
+Languages
+English – Professional
+Tamil – Native
 
----
+<div align="center">
 
-## Contact
+Open to Cloud Engineering and DevOps opportunities.
 
-Email: sakthisumathi2002@gmail.com  
-LinkedIn: https://www.linkedin.com/in/sakthibalan-devops  
-GitHub: https://github.com/sakth1x02
+<a href="mailto:sakthisumathi2002@gmail.com">Contact Me</a>
+
+</div>
