@@ -1,136 +1,99 @@
 <div align="center">
 
-Sakthibalan M
-Cloud Engineer | AWS | Terraform | Ansible | Linux
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,55:14467A,100:FF9900&height=240&section=header&text=Sakthibalan%20M&fontSize=60&fontColor=FFFFFF&fontAlignY=36&desc=Cloud%20Engineer%20%7C%20AWS%20Certified%20Solutions%20Architect%20%E2%80%93%20Associate&descSize=18&descAlignY=57&animation=fadeIn" alt="Sakthibalan M, Cloud Engineer" />
 
-<p> <a href="https://www.linkedin.com/in/sakthibalan-devops"> <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" /> </a> <a href="https://github.com/sakth1x02"> <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github" /> </a> <a href="mailto:sakthisumathi2002@gmail.com"> <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" /> </a> </p>
+<a href="https://github.com/sakth1x02">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=FF9900&center=true&vCenter=true&width=650&lines=Migrating+on-premises+workloads+to+AWS;Designing+architectures+around+client+needs;Managing+infrastructure+with+Terraform+%26+Ansible" alt="What I do" />
+</a>
+
+<p>
+  <a href="https://www.linkedin.com/in/sakthibalan-devops"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:sakthisumathi2002@gmail.com"><img src="https://img.shields.io/badge/Email-Get_in_touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.credly.com/badges/3ca21e80-3d69-47ad-b855-d292a680c88d/public_url"><img src="https://img.shields.io/badge/AWS_SAA-Verify-FF9900?style=for-the-badge&logo=credly&logoColor=white" alt="Verify AWS certification" /></a>
+</p>
 
 📍 Chennai, India
 
 </div>
 
-👨‍💻 About Me
+## About me
 
-Cloud Engineer with 2+ years of experience in AWS cloud infrastructure, server migration, database migration, and client support.
+I'm a cloud engineer with **2+ years of experience** in AWS infrastructure, server and database migration, and client support. I turn client requirements into architecture diagrams, move on-premises systems to AWS, and keep multiple client accounts running smoothly.
 
-☁️ Worked on migrating on-premises servers to AWS.
-🏗️ Prepared AWS architecture diagrams based on client requirements.
-🔄 Involved in database migration activities.
-👥 Managed multiple client AWS accounts.
-🛠️ Worked with Terraform and Ansible for infrastructure management.
-🎫 Handled client support tickets and technical troubleshooting.
+## How I deliver a migration
 
-I enjoy learning new cloud technologies and working on infrastructure automation and cloud solutions.
+```mermaid
+flowchart LR
+    A([Gather requirements]) --> B([Design AWS architecture])
+    B --> C([Migrate servers and databases])
+    C --> D([Manage with Terraform and Ansible])
+    D --> E([Monitor and support])
+    classDef step fill:#0B1F3A,stroke:#FF9900,stroke-width:2px,color:#FFFFFF
+    class A,B,C,D,E step
+```
 
-🛠️ Technical Skills
-Cloud Platform
-
-<p> <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" /> </p>
-
-Infrastructure as Code
-
-<p> <img src="https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white" /> <img src="https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white" /> </p>
-
-Operating Systems & Scripting
-
-<p> <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" /> <img src="https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnubash&logoColor=white" /> <img src="https://img.shields.io/badge/Windows_Server-0078D6?style=for-the-badge&logo=windows&logoColor=white" /> </p>
-
-Version Control
-
-<p> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" /> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /> </p>
-
-Monitoring & Networking
-
-<p> <img src="https://img.shields.io/badge/Amazon_CloudWatch-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" /> <img src="https://img.shields.io/badge/Networking-00599C?style=for-the-badge&logo=cisco&logoColor=white" /> </p>
-
-🚀 Professional Experience
-Cloud Engineer | Hadstechnovations
-
-August 2024 – Present
-
-Worked on migrating on-premises data servers to AWS cloud infrastructure.
-Gathered client requirements and prepared AWS architecture diagrams.
-Designed cloud infrastructure solutions based on client requirements.
-Participated in database migration activities.
-Managed multiple client AWS accounts.
-Monitored cloud resources and supported infrastructure operations.
-Handled support tickets and followed up on technical issues.
-Assisted in server troubleshooting and issue resolution.
-Worked with Terraform and Ansible for infrastructure management.
-Coordinated with clients and internal teams to ensure smooth operations.
-📂 Areas of Experience
-
-<table> <tr> <td width="50%">
-
-☁️ Cloud Migration
-On-Premises to AWS Migration
-Database Migration
-Cloud Infrastructure
-
-</td> <td width="50%">
-
-🏗️ Cloud Architecture
-Client Requirement Gathering
-AWS Architecture Diagrams
-Infrastructure Planning
-
-</td> </tr> <tr> <td width="50%">
-
-⚙️ Automation
-Terraform
-Ansible
-Infrastructure Management
-
-</td> <td width="50%">
-
-🔧 Cloud Support
-AWS Account Management
-Support Ticket Handling
-Monitoring & Troubleshooting
-
-</td> </tr> </table>
-
-📊 GitHub Statistics
+## Tech stack
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=sakth1x02&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sakth1x02&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=sakth1x02&theme=tokyonight&hide_border=true" />
+<img src="https://skillicons.dev/icons?i=aws,terraform,ansible,linux,bash,windows,git,github&perline=8" alt="AWS, Terraform, Ansible, Linux, Bash, Windows Server, Git, GitHub" />
 
 </div>
 
-🎓 Education
+| Area | What I work with |
+|:--|:--|
+| **Cloud** | AWS, Amazon CloudWatch |
+| **Infrastructure as code** | Terraform, Ansible |
+| **Systems and scripting** | Linux, Windows Server, Bash |
+| **Version control** | Git, GitHub |
+| **Networking** | Networking fundamentals and troubleshooting |
 
-B.E Mechanical Engineering
-Karpagam Institute of Technology, Coimbatore
-2020 – 2024 | CGPA: 7.64
+## Experience
 
-🏆 Certifications
-AWS Certified Solutions Architect – Associate
-<a href="https://www.credly.com/badges/3ca21e80-3d69-47ad-b855-d292a680c88d/public_url">View Certificate ↗</a>
-DevOps Certification – QTree Technologies (2024)
-NPTEL – Design Practice (2023)
-🌐 Languages
-English – Professional
-Tamil – Native
+### Cloud Engineer, Hadstechnovations
+**August 2024 – Present**
+
+**Migration and architecture**
+- Migrated on-premises data servers to AWS and took part in database migrations.
+- Gathered client requirements, then designed cloud solutions and AWS architecture diagrams.
+
+**Operations and support**
+- Managed multiple client AWS accounts and monitored cloud resources.
+- Managed infrastructure with Terraform and Ansible.
+- Handled support tickets, troubleshot servers and followed issues through with clients and internal teams.
+
+## Certifications and education
+
+| Credential | Issuer | Year |
+|:--|:--|:--:|
+| [**AWS Certified Solutions Architect – Associate**](https://www.credly.com/badges/3ca21e80-3d69-47ad-b855-d292a680c88d/public_url) | Amazon Web Services | |
+| DevOps Certification | QTree Technologies | 2024 |
+| Design Practice | NPTEL | 2023 |
+| B.E. Mechanical Engineering, CGPA 7.64 | Karpagam Institute of Technology, Coimbatore | 2020 – 2024 |
+
+**Languages:** English (professional), Tamil (native)
+
+## GitHub activity
 
 <div align="center">
 
-🤝 Let's Connect!
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=sakth1x02&show_icons=true&hide_border=true&bg_color=0B1F3A&title_color=FF9900&icon_color=FF9900&text_color=FFFFFF" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sakth1x02&layout=compact&hide_border=true&bg_color=0B1F3A&title_color=FF9900&text_color=FFFFFF" alt="Top languages" />
 
-I'm interested in Cloud Engineering, AWS Infrastructure, and DevOps opportunities.
+<img src="https://streak-stats.demolab.com?user=sakth1x02&hide_border=true&background=0B1F3A&ring=FF9900&fire=FF9900&currStreakLabel=FF9900&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=FFFFFF&dates=A9B8CC" alt="GitHub streak" />
 
-<a href="mailto:sakthisumathi2002@gmail.com"> <img src="https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" /> </a>
+</div>
 
-<br/><br/>
+---
 
-Thanks for visiting my profile!
+<div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=sakth1x02&label=Profile%20Views&color=blue&style=flat" />
+### Open to Cloud Engineering, AWS Infrastructure and DevOps opportunities
+
+<a href="mailto:sakthisumathi2002@gmail.com"><img src="https://img.shields.io/badge/Email_me-FF9900?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" /></a>
+
+<img src="https://komarev.com/ghpvc/?username=sakth1x02&label=Profile%20views&color=14467A&style=flat" alt="Profile views" />
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,55:14467A,100:FF9900&height=120&section=footer" alt="" />
 
 </div>
